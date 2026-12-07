@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build:vercel",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/api/account", "destination": "/api/marq?route=account" },
+    { "source": "/api/favorite", "destination": "/api/marq?route=favorite" },
+    { "source": "/api/logout", "destination": "/api/marq?route=logout" },
+    { "source": "/api/email-code", "destination": "/api/marq?route=email-code" }
+  ]
+}

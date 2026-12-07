@@ -1,0 +1,15 @@
+{
+  "name": "marq-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:vercel": "node scripts/build-vercel.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "postgres": "^4.2.0"
+  }
+}
